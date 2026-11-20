@@ -8,8 +8,8 @@ A quantitative finance project that evaluates 5-year historical daily market dat
 
 This project implements an end-to-end quantitative data pipeline:
 1. **Data Acquisition & Preprocessing:** Downloaded 5 years of daily Adjusted Close prices via `yfinance`, handled non-trading market gaps using forward-fill (`.ffill()`), and normalized asset prices to a 1.0 baseline.
-2. **Asset Metrics Evaluation:** Computed key individual performance metrics including Cumulative Return, Annual Return, Annualized Volatility, and the Sharpe Ratio (\\(R_f = 1.0\%\\)).
-3. **Monte Carlo Simulation:** Executed 10,000 randomized asset weight configurations (\\(\sum w_i = 1.0\\)) using the historical covariance matrix (\\(\Sigma\\)).
+2. **Asset Metrics Evaluation:** Computed key individual performance metrics including Cumulative Return, Annual Return, Annualized Volatility, and the Sharpe Ratio ((R_f = 1.0\%)).
+3. **Monte Carlo Simulation:** Executed 10,000 randomized asset weight configurations ((sum w_i = 1.0) using the historical covariance matrix ((Sigma)).
 4. **Efficient Frontier Mapping:** Identified the **Max Sharpe (Optimal)** portfolio and **Minimum Volatility (Min Risk)** portfolio allocations.
 
 ---
